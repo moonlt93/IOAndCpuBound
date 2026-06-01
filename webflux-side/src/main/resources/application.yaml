@@ -1,0 +1,27 @@
+spring:
+    datasource:
+        mysql:
+            url: jdbc:mysql://localhost:3306/mydatabase
+            username: myuser
+            password: secret
+            driver-class-name: com.mysql.cj.jdbc.Driver
+
+        postgres:
+            url: jdbc:postgresql://localhost:5432/mydatabase
+            username: myuser
+            password: secret
+            driver-class-name: org.postgresql.Driver
+
+    jpa:
+        hibernate:
+            ddl-auto: none
+        show-sql: true
+
+    data:
+        redis:
+            host: localhost
+            port: 6379
+
+    docker:
+        compose:
+            enabled: false
